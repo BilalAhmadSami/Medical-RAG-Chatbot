@@ -102,7 +102,15 @@ python app.py
 - "What deep learning methods are used to detect diabetic retinopathy?"
 - "Why is early screening important?"
 
-*(Add screenshots of the running app here once deployed.)*
+---
+
+## Screenshots
+
+The chatbot answering questions with grounded, **source-cited** responses, each ending with a safety disclaimer:
+
+![Early screening — grounded answer with cited sources](assets/Screenshot_Screening.png)
+
+![Five-stage DR severity scale — answered from the source papers with citations](assets/Screenshot_Stages.png)
 
 ---
 
@@ -122,12 +130,4 @@ All tunable settings live in `src/config.py`:
 - Add more diseases and clinical guideline sources
 - Try a stronger or domain-specific embedding model (e.g. BioBERT-based)
 - Add a re-ranking step after retrieval
-- Evaluate retrieval quality (recall@k) and answer faithfulness
-- Deploy on HuggingFace Spaces with a persistent vector store
-
----
-
-## Security notes
-
-- API keys live only in `.env`, which is gitignored — never hardcoded.
-- Source PDFs and the vector store are gitignored (no documents
+- Eval

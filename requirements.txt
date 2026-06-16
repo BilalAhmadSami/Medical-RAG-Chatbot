@@ -1,0 +1,25 @@
+# Minimum-version constraints (>=) let pip resolve a mutually compatible set.
+# This avoids hard-pin conflicts (e.g. langchain-chroma needs chromadb>=1.0.9).
+
+# --- RAG orchestration ---
+langchain>=0.3.27
+langchain-community>=0.3.27
+langchain-groq>=0.3.2
+langchain-chroma>=0.2.4
+langchain-huggingface>=0.2.0
+
+# --- Vector store + embeddings ---
+chromadb>=1.0.9
+sentence-transformers>=3.3.1
+
+# --- PDF parsing ---
+pypdf>=5.1.0
+
+# --- LLM provider (Groq, free tier) ---
+groq>=0.13.0
+
+# --- UI ---
+gradio>=5.9.1
+
+# --- Config / env ---
+python-dotenv>=1.0.1

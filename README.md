@@ -1,5 +1,7 @@
 # Medical RAG Chatbot — Diabetic Retinopathy
 
+**🔗 Live Demo:** [Try it on HuggingFace Spaces](https://huggingface.co/spaces/bs01338/Medical-RAG-Chatbot)
+
 A retrieval-augmented generation (RAG) chatbot that answers natural-language
 questions about **diabetic retinopathy**, grounded in open-access research
 papers. It retrieves relevant passages from a document collection and uses a
@@ -128,5 +130,4 @@ All tunable settings live in `src/config.py`:
 ## Security notes
 
 - API keys live only in `.env`, which is gitignored — never hardcoded.
-- Source PDFs and the vector store are gitignored (no documents/datasets in the repo).
-- Sources used are open-access arXiv papers — no copyrighted or university material.
+- Source PDFs and the vector store are gitignored (no documents
